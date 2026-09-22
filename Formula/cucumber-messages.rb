@@ -1,26 +1,26 @@
-# Generated with JReleaser 1.23.0 at 2026-04-06T01:05:53.970181647Z
+# Generated with JReleaser 1.26.0 at 2026-09-22T22:41:41.949478756Z
 
 class CucumberMessages < Formula
   desc "A commandline interface to work with Cucumber Messages"
   homepage "https://cucumber.io"
-  version "0.3.4"
+  version "0.3.5"
   license "MIT AND Apache-2.0 AND (GPL-2.0 WITH Classpath-exception-2.0)"
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/cucumber/messages-cli/releases/download/v0.3.4/cucumber-messages-standalone-0.3.4-linux-aarch_64.zip"
-    sha256 "3d017239384d4a0d4b51ec3c51fbe3a4eb1323eeecbed37d17face199d1405df"
+    url "https://github.com/cucumber/messages-cli/releases/download/v0.3.5/cucumber-messages-standalone-0.3.5-linux-aarch_64.zip"
+    sha256 "04d8ec3b29f27184fe01c35a5c50f0c438f9c7536c71dc0cafb04e3de0f6751c"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/cucumber/messages-cli/releases/download/v0.3.4/cucumber-messages-standalone-0.3.4-linux-x86_64.zip"
-    sha256 "f17358a2b732851a136ef8ba7f80e4f78cf888ee6fe5a77cd43adacc7c8a13b9"
+    url "https://github.com/cucumber/messages-cli/releases/download/v0.3.5/cucumber-messages-standalone-0.3.5-linux-x86_64.zip"
+    sha256 "f63da981bd9715efaa04555ef53ad5b00fa0bc01ad3a79c60b4e14c3aebdd484"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/cucumber/messages-cli/releases/download/v0.3.4/cucumber-messages-standalone-0.3.4-osx-aarch_64.zip"
-    sha256 "5a626bd31c2058a8f5d36f7a80b8e83c94a7bfbbfe4d9524c690263ad2835aa0"
+    url "https://github.com/cucumber/messages-cli/releases/download/v0.3.5/cucumber-messages-standalone-0.3.5-osx-aarch_64.zip"
+    sha256 "c07bf8ac84dc53529b85db55eb59637646436df653b8df52c51bc0a7d5929061"
   end
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/cucumber/messages-cli/releases/download/v0.3.4/cucumber-messages-standalone-0.3.4-osx-x86_64.zip"
-    sha256 "afdaaca7947cfb12add6b00c529ce56fcc35406d07b0e1d30c6f4d1cf066f1ca"
+    url "https://github.com/cucumber/messages-cli/releases/download/v0.3.5/cucumber-messages-standalone-0.3.5-osx-x86_64.zip"
+    sha256 "a823a74be27a519b124c3650db4ae719b5761cfa7ea4e8eb1cee7ee2d593185b"
   end
 
 
@@ -42,6 +42,6 @@ class CucumberMessages < Formula
 
   test do
     output = shell_output("#{bin}/cucumber-messages --version")
-    assert_match "0.3.4", output
+    assert_match "0.3.5", output
   end
 end
