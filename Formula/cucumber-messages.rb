@@ -1,4 +1,4 @@
-# Generated with JReleaser 1.26.0 at 2026-09-22T22:41:41.949478756Z
+# Generated with JReleaser 1.26.0 at 2026-09-22T22:47:10.846521988Z
 
 class CucumberMessages < Formula
   desc "A commandline interface to work with Cucumber Messages"
@@ -8,19 +8,19 @@ class CucumberMessages < Formula
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "https://github.com/cucumber/messages-cli/releases/download/v0.3.5/cucumber-messages-standalone-0.3.5-linux-aarch_64.zip"
-    sha256 "04d8ec3b29f27184fe01c35a5c50f0c438f9c7536c71dc0cafb04e3de0f6751c"
+    sha256 "1cedbcb1a10e13181e74fe2216cb33862facf6847b2ac96a8854cfea9d138fb5"
   end
   if OS.linux? && Hardware::CPU.intel?
     url "https://github.com/cucumber/messages-cli/releases/download/v0.3.5/cucumber-messages-standalone-0.3.5-linux-x86_64.zip"
-    sha256 "f63da981bd9715efaa04555ef53ad5b00fa0bc01ad3a79c60b4e14c3aebdd484"
+    sha256 "c76c85abdcf5b77098d10b8edc838b0514df9a94e2cdb1b39134704723fb5875"
   end
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/cucumber/messages-cli/releases/download/v0.3.5/cucumber-messages-standalone-0.3.5-osx-aarch_64.zip"
-    sha256 "c07bf8ac84dc53529b85db55eb59637646436df653b8df52c51bc0a7d5929061"
+    sha256 "4054daa63719a84ab90c96b43689e0f24638f4f62b412a42f17249feee75f4f2"
   end
   if OS.mac? && Hardware::CPU.intel?
     url "https://github.com/cucumber/messages-cli/releases/download/v0.3.5/cucumber-messages-standalone-0.3.5-osx-x86_64.zip"
-    sha256 "a823a74be27a519b124c3650db4ae719b5761cfa7ea4e8eb1cee7ee2d593185b"
+    sha256 "9e57701faa76dd3dc7f124d743f04f51a53b64f99c5ae24b9b72d1b4d47ef89c"
   end
 
 
