@@ -1,4 +1,4 @@
-# Generated with JReleaser 1.27.0 at 2026-12-07T22:10:50.067363818Z
+# Generated with JReleaser 1.27.0 at 2026-12-07T23:05:57.306053934Z
 
 class Gherkin < Formula
   desc "Commandline interface to work Gherkin documents"
@@ -8,19 +8,19 @@ class Gherkin < Formula
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.2/gherkin-standalone-0.1.2-linux-aarch_64.zip"
-    sha256 "aa3394e24d7f8389ff9634715634be6b7ed829297f73ac76e16f1bd63d6ee780"
+    sha256 "1437179ec3e87537ecda81a85375bb1bad85aaac4da18dcf6f95a952ff4497f5"
   end
   if OS.linux? && Hardware::CPU.intel?
     url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.2/gherkin-standalone-0.1.2-linux-x86_64.zip"
-    sha256 "f43497399d40220d95ee348921be02c7ac63dec4440d04aa0ca650e577034035"
+    sha256 "451fdc74e0974d08dadc8c954f8fd0b9450f8de60e7986c661267563f22a1621"
   end
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.2/gherkin-standalone-0.1.2-osx-aarch_64.zip"
-    sha256 "ab7d34d32ac03ab4cec2ed955bb2d1817e1cde456ecf58bbab7945b8f6afc45a"
+    sha256 "1fb72f0131424a07c396594b6c157fdd710c2a1a6b7ced6778463f38ab3325d2"
   end
   if OS.mac? && Hardware::CPU.intel?
     url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.2/gherkin-standalone-0.1.2-osx-x86_64.zip"
-    sha256 "f7ae8a3a8b07518e2e7960fc1c75723a75ad1591c607c6ad0947177504992132"
+    sha256 "e78f8422e248a7eb947005791cab08cbc73d02800991cfb5d9471af822cc9781"
   end
 
 
