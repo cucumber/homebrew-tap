@@ -1,26 +1,26 @@
-# Generated with JReleaser 1.27.0 at 2026-12-02T01:50:42.247977042Z
+# Generated with JReleaser 1.27.0 at 2026-12-07T22:10:50.067363818Z
 
 class Gherkin < Formula
   desc "Commandline interface to work Gherkin documents"
   homepage "https://cucumber.io"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT AND Apache-2.0 AND (GPL-2.0 WITH Classpath-exception-2.0)"
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.1/gherkin-standalone-0.1.1-linux-aarch_64.zip"
-    sha256 "a1a41e7dfafa809022072dbf9bf32b1c188bde9d851beb3b17eca980ee657d8c"
+    url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.2/gherkin-standalone-0.1.2-linux-aarch_64.zip"
+    sha256 "aa3394e24d7f8389ff9634715634be6b7ed829297f73ac76e16f1bd63d6ee780"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.1/gherkin-standalone-0.1.1-linux-x86_64.zip"
-    sha256 "6ae4fddbf2e1aae522954800dac93fb4d2bf2ea9383458b9bed6afbe48e72bb0"
+    url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.2/gherkin-standalone-0.1.2-linux-x86_64.zip"
+    sha256 "f43497399d40220d95ee348921be02c7ac63dec4440d04aa0ca650e577034035"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.1/gherkin-standalone-0.1.1-osx-aarch_64.zip"
-    sha256 "2c7bfdb57775aa977aadb3d982dc54cfc4a4dd1d3e171f8302c2c58770511fec"
+    url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.2/gherkin-standalone-0.1.2-osx-aarch_64.zip"
+    sha256 "ab7d34d32ac03ab4cec2ed955bb2d1817e1cde456ecf58bbab7945b8f6afc45a"
   end
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.1/gherkin-standalone-0.1.1-osx-x86_64.zip"
-    sha256 "0f8cc4a386155c4e620b855a8d5a3ddaf7aac8f670f5f2d8d4c5b03315dd242e"
+    url "https://github.com/cucumber/gherkin-cli/releases/download/v0.1.2/gherkin-standalone-0.1.2-osx-x86_64.zip"
+    sha256 "f7ae8a3a8b07518e2e7960fc1c75723a75ad1591c607c6ad0947177504992132"
   end
 
 
@@ -42,6 +42,6 @@ class Gherkin < Formula
 
   test do
     output = shell_output("#{bin}/gherkin --version")
-    assert_match "0.1.1", output
+    assert_match "0.1.2", output
   end
 end
